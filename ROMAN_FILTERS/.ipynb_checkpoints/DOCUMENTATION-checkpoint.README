@@ -1,0 +1,7 @@
+DOCUMENTATION:
+  PURPOSE: Roman filter transmissions
+  SOURCE:  https://github.com/GalSim-developers/GalSim/blob/releases/2.5/share/roman/Roman_effarea_20210614.txt
+  NOTES:
+  - ROMAN_[filter].dat files are create by command (Perlmutter@NERSC)
+  -    $TD_SOFTWARE/desc_misc_scripts/util/snana_reformat_filters_roman.py
+DOCUMENTATION_END:
